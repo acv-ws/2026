@@ -38,7 +38,7 @@ Jump to [Invited Speakers](#invited-speakers) (w/ abstracts), [Contributed Prese
 
 | **9:00-9:45** | (**At Room B2.02**) [**Justin Hsu**](https://www.justinhsu.net/) (Cornell U), *Type Systems for Exchangeability* **(Joint Keynote with [VeriProP 2026](https://veriprop.github.io/2026/))** |
 | 9:45-10:00 | Mini-break | 
-| **10:00-10:30** |  <a href="https://research.birmingham.ac.uk/en/persons/pouya-partow/">**Pouya Partow**</a>, <a href="https://sergey-goncharov.org/">Sergey Goncharov</a> (U Birmingham), *Coalgebraic Notions of Simulation, Bisimulation and Relators* <a href="https://youtu.be/TQJSrKti0yc">video</a> |
+| **10:00-10:30** |  <a href="https://research.birmingham.ac.uk/en/persons/pouya-partow/">**Pouya Partow**</a>, <a href="https://sergey-goncharov.org/">Sergey Goncharov</a> (U Birmingham), *Coalgebraic Notions of Simulation, Bisimulation and Relators* <a href="https://drive.google.com/file/d/1S2eooiOhc7DmZWHB-LnC33VMWAF02FzS/view?usp=sharing">slides</a> <a href="https://youtu.be/TQJSrKti0yc">video</a> |
 | 10:30-11:00 | Coffee break | 
 | **11:00-11:30** |  <a href="https://sciences-techniques.univ-nantes.fr/guilhem-jaber">**Guilhème Jaber**</a> (Nantes Université), *Compositional Verification of Higher-Order Effectful Programs via Interactive Semantics* <a href="https://youtu.be/RIs9R7Wcipw">video</a> |
 | **11:30-12:00** | <a href="https://www.cs.ox.ac.uk/people/zev.shirazi/">**Zev Shirazi**</a> (U Oxford), *Why codensity lifting works: A formal perspective* <a href="https://youtu.be/cIezTb-Hmnc">video</a> |
